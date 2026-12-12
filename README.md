@@ -35,6 +35,8 @@ Background spans a decade across marketing, product, and data science - which me
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
 </p>
 
 #### ML & AI frameworks
@@ -45,6 +47,15 @@ Background spans a decade across marketing, product, and data science - which me
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Anthropic-CC785C?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=flat&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/LlamaIndex-6B4FBB?style=flat" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLTK-154F5B?style=flat" />
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat" />
+  <img src="https://img.shields.io/badge/statsmodels-4051B5?style=flat" />
 </p>
 
 #### Data & pipelines
@@ -54,6 +65,9 @@ Background spans a decade across marketing, product, and data science - which me
   <img src="https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=google-cloud&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastHTML-3CDD8C?style=flat" />
 </p>
 
 #### Tools & environment
@@ -63,6 +77,23 @@ Background spans a decade across marketing, product, and data science - which me
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat&logo=google-analytics&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Codex-000000?style=flat" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat" />
+  <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat&logo=rstudioide&logoColor=white" />
+</p>
+
+#### Cloud, BI & analytics
+<p>
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat" />
+  <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=flat&logo=looker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat" />
+  <img src="https://img.shields.io/badge/Search_Console-458CF5?style=flat&logo=googlesearchconsole&logoColor=white" />
+  <img src="https://img.shields.io/badge/HubSpot-FF7A59?style=flat&logo=hubspot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe_Analytics-FA0F00?style=flat" />
 </p>
 
 ---
