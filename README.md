@@ -98,6 +98,16 @@ Background spans a decade across marketing, product, and data science - which me
 
 ---
 
+### Certifications
+
+<p>
+  <a href="https://www.credly.com/badges/05d11079-1981-4e0f-92f0-ae954297de42"><img src="profile/gcp-professional-agentic-architect.png" width="110" alt="Google Cloud Certified Professional Agentic Architect badge" /></a>
+</p>
+
+**Google Cloud Certified – Professional Agentic Architect** (Dec 2026) · [Verify on Credly](https://www.credly.com/badges/05d11079-1981-4e0f-92f0-ae954297de42)
+
+---
+
 ### GitHub stats
 
 <p align="center">
