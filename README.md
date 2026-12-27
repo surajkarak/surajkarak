@@ -111,8 +111,8 @@ Background spans a decade across marketing, product, and data science - which me
 ### GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=surajkarak&show_icons=true&theme=github_dark&hide_border=true&hide=issues&count_private=true&cache_seconds=1800" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=surajkarak&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="150" />
+  <img src="profile/stats.svg" alt="GitHub stats" height="150" />
+  <img src="profile/top-langs.svg" alt="Top languages" height="150" />
 </p>
 
 ---
